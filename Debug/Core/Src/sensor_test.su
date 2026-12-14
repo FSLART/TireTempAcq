@@ -1,0 +1,10 @@
+../Core/Src/sensor_test.c:46:13:read_bus_levels	8	static
+../Core/Src/sensor_test.c:52:26:init_bus	32	static
+../Core/Src/sensor_test.c:87:18:read_mlx90614	64	static
+../Core/Src/sensor_test.c:116:5:MLX90641_I2CRead	56	static,ignoring_inline_asm
+../Core/Src/sensor_test.c:136:5:MLX90641_I2CWrite	40	static
+../Core/Src/sensor_test.c:143:5:MLX90641_I2CGeneralReset	24	static
+../Core/Src/sensor_test.c:149:18:init_mlx90641	24	static
+../Core/Src/sensor_test.c:177:18:read_mlx90641	56	static
+../Core/Src/sensor_test.c:230:18:read_sensor	24	static
+../Core/Src/sensor_test.c:249:6:SensorTest_Run	16	static

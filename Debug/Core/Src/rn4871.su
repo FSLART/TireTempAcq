@@ -1,0 +1,9 @@
+../Core/Src/rn4871.c:36:13:console_command	40	static
+../Core/Src/rn4871.c:57:13:contains_word	24	static
+../Core/Src/rn4871.c:69:13:enter_console	24	static
+../Core/Src/rn4871.c:78:6:RN4871_Init	112	static
+../Core/Src/rn4871.c:144:13:append_temperature	56	static
+../Core/Src/rn4871.c:161:6:RN4871_Publish	64	static,ignoring_inline_asm
+../Core/Src/rn4871.c:200:6:RN4871_Tick	16	static
+../Core/Src/rn4871.c:229:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/rn4871.c:252:6:HAL_UART_ErrorCallback	16	static
